@@ -1,8 +1,8 @@
 ## Algorithm Study
 
 - [Home](Home)
-- [Week 01 — 자료구조 기반 구현](Week-01)
-- [Week 02 — 정렬·탐색 알고리즘](Week-02)
-- [Week 03 — 그래프·트리 탐색](Week-03)
-- [Week 04 — 최단 경로·서로소 집합·DP](Week-04)
-- [Week 05 이후 — 실전 문제 풀이](Week-05)
+
+### Week 01
+
+- [과제 문제](Week-01#week-01-assignment)
+- [모의 코딩 테스트](Week-01#week-01-mock-test)
