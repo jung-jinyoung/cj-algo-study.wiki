@@ -33,49 +33,70 @@
 
 ## 과제
 
-> 과제 PR 마감: 화요일 23:59
+> 과제 PR 마감: 화요일 23:59  
+> 유형별 필수 2문제와 선택 도전 1문제로 구성합니다.
 
 <details>
-<summary><strong>과제 1 — 구현 및 시뮬레이션</strong></summary>
+<summary><strong>1. 구현 및 시뮬레이션</strong></summary>
 
 <br>
 
-| 항목 | 내용 |
-|---|---|
-| 문제 | 문제 이름 |
-| 난이도 | - |
-| 핵심 유형 | 구현·시뮬레이션 |
-| 문제 링크 | [문제 풀기](PROBLEM_LINK) |
+| 구분 | 문제 | 플랫폼 | 난이도 | 링크 |
+|:---:|---|---|:---:|:---:|
+| 필수 | 2001. 파리 퇴치 | SWEA | D2 | [문제 찾기](https://swexpertacademy.com/main/code/problem/problemList.do?problemTitle=2001) |
+| 필수 | 1954. 달팽이 숫자 | SWEA | D2 | [문제 찾기](https://swexpertacademy.com/main/code/problem/problemList.do?problemTitle=1954) |
+| 도전 | 문자열 압축 | 프로그래머스 | Level 2 | [문제 풀기](https://school.programmers.co.kr/learn/courses/30/lessons/60057) |
+
+### 학습 포인트
+
+- 1차원·2차원 배열 순회
+- 탐색 범위와 인덱스 관리
+- 방향 배열과 이동 조건
+- 문자열 단위별 완전탐색
+- 마지막에 남은 값 처리
 
 </details>
 
 <details>
-<summary><strong>과제 2 — 문자열·해시</strong></summary>
+<summary><strong>2. 문자열 및 해시</strong></summary>
 
 <br>
 
-| 항목 | 내용 |
-|---|---|
-| 문제 | 문제 이름 |
-| 난이도 | - |
-| 핵심 유형 | 문자열·해시 |
-| 문제 링크 | [문제 풀기](PROBLEM_LINK) |
+| 구분 | 문제 | 플랫폼 | 난이도 | 링크 |
+|:---:|---|---|:---:|:---:|
+| 필수 | 1204. 최빈수 구하기 | SWEA | D2 | [문제 찾기](https://swexpertacademy.com/main/code/problem/problemList.do?problemTitle=1204) |
+| 필수 | 완주하지 못한 선수 | 프로그래머스 | Level 1 | [문제 풀기](https://school.programmers.co.kr/learn/courses/30/lessons/42576) |
+| 도전 | 전화번호 목록 | 프로그래머스 | Level 2 | [문제 풀기](https://school.programmers.co.kr/learn/courses/30/lessons/42577) |
+
+### 학습 포인트
+
+- 문자열 비교
+- 빈도 배열과 해시맵
+- 중복되는 키의 개수 관리
+- 동률 조건 처리
+- 접두어 검사
+- 이중 반복과 해시 풀이의 시간복잡도 비교
 
 </details>
 
 <details>
-<summary><strong>과제 3 — 스택·큐</strong></summary>
+<summary><strong>3. 스택 및 큐</strong></summary>
 
 <br>
-<br>
 
+| 구분 | 문제 | 플랫폼 | 난이도 | 링크 |
+|:---:|---|---|:---:|:---:|
+| 필수 | 올바른 괄호 | 프로그래머스 | Level 2 | [문제 풀기](https://school.programmers.co.kr/learn/courses/30/lessons/12909) |
+| 필수 | 1225. 암호생성기 | SWEA | D3 | [문제 찾기](https://swexpertacademy.com/main/code/problem/problemList.do?problemTitle=1225) |
+| 도전 | 기능개발 | 프로그래머스 | Level 2 | [문제 풀기](https://school.programmers.co.kr/learn/courses/30/lessons/42586) |
 
-| 항목 | 내용 |
-|---|---|
-| 문제 | 문제 이름 |
-| 난이도 | - |
-| 핵심 유형 | 스택·큐 |
-| 문제 링크 | [문제 풀기](PROBLEM_LINK) |
+### 학습 포인트
+
+- LIFO와 FIFO의 차이
+- 스택을 이용한 괄호 검사
+- 큐의 앞에서 값을 꺼내고 뒤에 추가하기
+- 작업 순서를 유지하며 결과를 묶기
+- 배열 풀이와 큐 풀이 비교
 
 </details>
 
