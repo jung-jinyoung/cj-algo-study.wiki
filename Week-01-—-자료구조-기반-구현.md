@@ -159,6 +159,58 @@
 
 </details>
 
+<a id="week-01-recommended"></a>
+
+## 추천 기본 문제 정리
+
+> 기본 구현, 스택/큐, 문자열 관련 기본 문제 추가로 정리했습니다! (SWEA 기준)
+> 프로그래머스 같은 기출형 문제에서 막혔었다면 해당 문제들을 풀어보고 다시 돌아가보는 것을 추천합니다! 
+
+
+<details>
+<summary><strong>Simulation</strong></summary>
+
+<br>
+
+| 문제 | 난이도 | 링크 |
+|---|:---:|:---:|
+| 최대공약수와 최소공배수 | Lv.1 | [문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/12940) |
+| 소수 찾기 | Lv.1 | [문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/12921) |
+| 숫자 배열 회전 | SWEA D2 | [문제 링크](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV5Pq-OKAVYDFAUq) |
+| 가랏! RC카! | SWEA D2 | [문제 링크](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV5PjMgaALgDFAUq) |
+
+</details>
+
+
+<details>
+<summary><strong>Stack</strong></summary>
+
+<br>
+
+| 문제 | 난이도 | 링크 |
+|---|:---:|:---:|
+| 반복문자 지우기| D2 | [문제 풀기](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWTQbpTaQfEDFAVT&categoryId=AWTQbpTaQfEDFAVT&categoryType=CODE&problemTitle=%EB%B0%98%EB%B3%B5%EB%AC%B8%EC%9E%90&orderBy=FIRST_REG_DATETIME&selectCodeLang=ALL&select-1=&pageSize=10&pageIndex=1) |
+| 비밀번호 | D3 | [문제 찾기](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV14_DEKAJcCFAYD&categoryId=AV14_DEKAJcCFAYD&categoryType=CODE&problemTitle=%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8&orderBy=FIRST_REG_DATETIME&selectCodeLang=ALL&select-1=&pageSize=10&pageIndex=1) |
+| 계산기2 | D4 | [문제 풀기](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AV14nnAaAFACFAYD&categoryId=AV14nnAaAFACFAYD&categoryType=CODE&problemTitle=%EA%B3%84%EC%82%B0%EA%B8%B02&orderBy=FIRST_REG_DATETIME&selectCodeLang=ALL&select-1=&pageSize=10&pageIndex=1) |
+
+
+</details>
+
+
+<details>
+<summary><strong>Queue</strong></summary>
+
+<br>
+
+| 문제 | 난이도 | 링크 |
+|---|:---:|:---:|
+| 회전 | SWEA D2 | [문제 링크](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWT-lPB6dHUDFAVT) |
+| 피자 굽기 | SWEA D3 | [문제 링크](https://swexpertacademy.com/main/code/problem/problemDetail.do?contestProbId=AWTVlVB6bvMDFAVT) |
+| 프로세스 | Lv.2 | [문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/42587) |
+
+</details>
+
+
 ---
 
 [← Home으로 돌아가기](Home)
