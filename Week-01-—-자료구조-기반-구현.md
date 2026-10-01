@@ -127,9 +127,9 @@
 
 | 항목 | 내용 |
 |---|---|
-| 문제 | 테스트 종료 후 공개 |
-| 난이도 | - |
-| 문제 링크 | - |
+| 문제 | 이진 변환 반복하기 |
+| 난이도 | levle 2|
+| 문제 링크 | https://school.programmers.co.kr/learn/courses/30/lessons/70129 |
 
 </details>
 
@@ -140,9 +140,9 @@
 
 | 항목 | 내용 |
 |---|---|
-| 문제 | 테스트 종료 후 공개 |
-| 난이도 | - |
-| 문제 링크 | - |
+| 문제 | 주식 가격 |
+| 난이도 | level 2|
+| 문제 링크 | https://school.programmers.co.kr/learn/courses/30/lessons/42584 |
 
 </details>
 
@@ -153,9 +153,9 @@
 
 | 항목 | 내용 |
 |---|---|
-| 문제 | 테스트 종료 후 공개 |
-| 난이도 | - |
-| 문제 링크 | - |
+| 문제 | 신규 아이디 추천 |
+| 난이도 | level 1 |
+| 문제 링크 | https://school.programmers.co.kr/learn/courses/30/lessons/72410 |
 
 </details>
 
