@@ -69,8 +69,8 @@
 
 | 구분 | 문제 | 플랫폼 | 난이도 | 링크 |
 |:---:|---|---|:---:|:---:|
-| 필수 | 4839. 이진탐색 | SWEA | D2 | [문제 찾기](https://swexpertacademy.com/main/code/problem/problemList.do?problemTitle=4839) |
-| 필수 | 5207. 이진 탐색 | SWEA | D3 | [문제 찾기](https://swexpertacademy.com/main/code/problem/problemList.do?problemTitle=5207) |
+| 필수 | 704. Binary Search| LeetCode | Easy | [문제 찾기](https://leetcode.com/problems/binary-search/description/) |
+| 필수 | 3307. 최장 증가 부분 수열  | SWEA | D3 | [문제 찾기](https://swexpertacademy.com/main/code/problem/problemList.do?problemTitle=3307) |
 | 도전 | 입국심사 | 프로그래머스 | Level 3 | [문제 풀기](https://school.programmers.co.kr/learn/courses/30/lessons/43238) |
 
 ### 학습 포인트
