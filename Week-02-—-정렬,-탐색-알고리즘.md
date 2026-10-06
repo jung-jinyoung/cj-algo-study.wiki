@@ -99,7 +99,8 @@
 
 | 구분 | 문제 | 학습 알고리즘 | 플랫폼 | 난이도 | 링크 |
 |:---:|---|---|---|:---:|:---:|
-| 필수 | 4835. 구간합 | 누적합 | SWEA | D2 | [문제 찾기](https://swexpertacademy.com/main/code/problem/problemList.do?problemTitle=4835) |
+| 필수 | 4835. 구간합 **python only** | 누적합 | SWEA | D2 | [문제 찾기](https://swexpertacademy.com/main/code/problem/problemList.do?problemTitle=4835) |
+| 필수 | 303. Range Sum Query | 누적합 | LeetCode | Easy | [문제 찾기](https://leetcode.com/problems/range-sum-query-immutable/description/) |
 | 필수 | 연속된 부분 수열의 합 | 투 포인터 | 프로그래머스 | Level 2 | [문제 풀기](https://school.programmers.co.kr/learn/courses/30/lessons/178870) |
 | 도전 | 할인 행사 | 슬라이딩 윈도우 | 프로그래머스 | Level 2 | [문제 풀기](https://school.programmers.co.kr/learn/courses/30/lessons/131127) |
 
