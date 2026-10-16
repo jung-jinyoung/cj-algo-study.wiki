@@ -42,12 +42,21 @@
 
 <br>
 
-| 항목 | 내용 |
-|---|---|
-| 문제 | 문제 이름 |
-| 난이도 | - |
-| 핵심 유형 | 우선순위 큐·다익스트라 |
-| 문제 링크 | [문제 풀기](PROBLEM_LINK) |
+### 학습 목표
+
+- 음수 가중치가 없는 그래프에서 다익스트라를 적용할 수 있다.
+- 인접 리스트로 방향 그래프와 무방향 그래프를 표현할 수 있다.
+- 거리 배열과 우선순위 큐를 이용해 최단 거리를 갱신할 수 있다.
+- 오래된 큐 항목을 건너뛰는 이유를 설명할 수 있다.
+- 도달 불가능한 정점을 처리할 수 있다.
+
+### 문제
+
+| 문제 | 플랫폼 | 난이도 | 링크 |
+|---|---|---|---|
+| Dijkstra Algorithm | GeeksforGeeks | Medium | [문제 풀기](https://www.geeksforgeeks.org/problems/implementing-dijkstra-set-1-adjacency-matrix/1) |
+| 743. Network Delay Time | LeetCode | Medium | [문제 풀기](https://leetcode.com/problems/network-delay-time/) |
+| 배달 | 프로그래머스 | Lv. 2 | [문제 풀기](https://school.programmers.co.kr/learn/courses/30/lessons/12978) |
 
 </details>
 
@@ -56,12 +65,22 @@
 
 <br>
 
-| 항목 | 내용 |
-|---|---|
-| 문제 | 문제 이름 |
-| 난이도 | - |
-| 핵심 유형 | Union-Find |
-| 문제 링크 | [문제 풀기](PROBLEM_LINK) |
+### 학습 목표
+
+- `find`와 `union`으로 원소의 연결 관계를 관리할 수 있다.
+- 경로 압축과 size 또는 rank 기반 합치기를 구현할 수 있다.
+- 대표 원소를 비교해 두 원소의 연결 여부를 확인할 수 있다.
+- 연결된 집합의 개수를 구할 수 있다.
+- 무방향 그래프에서 Union-Find로 사이클을 판별할 수 있다.
+
+### 문제
+
+| 문제 | 플랫폼 | 난이도 | 링크 |
+|---|---|---|---|
+| 1971. Find if Path Exists in Graph | LeetCode | Easy | [문제 풀기](https://leetcode.com/problems/find-if-path-exists-in-graph/) |
+| 네트워크 | 프로그래머스 | Lv. 3 | [문제 풀기](https://school.programmers.co.kr/learn/courses/30/lessons/43162) |
+| 684. Redundant Connection | LeetCode | Medium | [문제 풀기](https://leetcode.com/problems/redundant-connection/) |
+
 
 </details>
 
@@ -70,12 +89,20 @@
 
 <br>
 
-| 항목 | 내용 |
-|---|---|
-| 문제 | 문제 이름 |
-| 난이도 | - |
-| 핵심 유형 | DP |
-| 문제 링크 | [문제 풀기](PROBLEM_LINK) |
+### 학습 목표
+
+- 반복되는 계산을 찾아 DP 상태로 정의할 수 있다.
+- 작은 입력을 분석해 점화식과 초기값을 도출할 수 있다.
+- 메모이제이션을 사용하는 탑다운과 바텀업의 차이를 설명할 수 있다.
+- 1차원 DP로 경우의 수, 최소 비용, 최대 이익을 구할 수 있다.
+
+### 문제
+
+| 문제 | 플랫폼 | 난이도 | 링크 |
+|---|---|---|---|
+| 70. Climbing Stairs | LeetCode | Easy | [문제 풀기](https://leetcode.com/problems/climbing-stairs/) |
+| 746. Min Cost Climbing Stairs | LeetCode | Easy | [문제 풀기](https://leetcode.com/problems/min-cost-climbing-stairs/) |
+| 198. House Robber | LeetCode | Medium | [문제 풀기](https://leetcode.com/problems/house-robber/) |
 
 </details>
 
